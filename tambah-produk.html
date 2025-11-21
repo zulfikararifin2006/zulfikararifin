@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Tambah Produk</title>
+  <link rel="stylesheet" href="tambah-produk.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Form Tambah Produk</h2>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <label for="nama">Nama Produk</label>
+      <input type="text" id="nama" name="nama" placeholder="Masukkan nama produk" required />
+      <label for="harga">Harga Produk</label>
+      <input type="number" id="harga" name="harga" placeholder="Masukkan harga" required />
+      <label for="kategori">Kategori</label>
+      <select id="kategori" name="kategori" required>
+        <option value="">— Pilih Kategori —</option>
+        <option value="ebook">E‑Book</option>
+        <option value="template-ppt">Template PPT</option>
+        <option value="spreadsheet">Spreadsheet</option>
+      </select>
+      <label for="gambar">Gambar Produk</label>
+      <input type="file" id="gambar" name="gambar" accept="image/*" required />
+      <label for="penulis">Penulis</label>
+      <input type="text" id="penulis" name="penulis" placeholder="Nama penulis" />
+      <label for="penerbit">Penerbit</label>
+      <input type="text" id="penerbit" name="penerbit" placeholder="Nama penerbit" />
+      <label for="sinopsis">Deskripsi / Sinopsis Produk</label>
+      <textarea id="sinopsis" name="sinopsis" placeholder="Tuliskan deskripsi produk"></textarea>
+      <button class="btn-submit" type="submit">Tambah Produk</button>
+    </form>
+    <a href="product.html"><button class="btn-cancel">Batal</button></a>
+  </div>
+</body>
+</html>
